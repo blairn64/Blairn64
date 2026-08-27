@@ -22,7 +22,7 @@ My main systems and automation playground. It contains PowerShell tooling, infra
 - [IT operations toolkit](https://github.com/blairn64/Automation/tree/main/it-ops)
 - [Enterprise simulation](https://github.com/blairn64/Automation/tree/main/enterprise-lab)
 - [Monitoring and security](https://github.com/blairn64/Automation/tree/main/monitoring)
-- [Incident scenarios](https://github.com/blairn64/Automation/tree/main/incidents)
+- [Incident scenarios](https://github.com/blairn64/Automation/tree/main/incident-scenarios)
 
 ### [c0miX](https://github.com/blairn64/c0miX)
 A Flask-based proof of concept and a good example of how I experiment with application logic, data and small web systems.
